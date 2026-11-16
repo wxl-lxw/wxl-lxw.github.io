@@ -1,5 +1,11 @@
 papers:
 
+  - title: "Securing Multi-Agent Systems by Design"
+    authors: "<b>Xilong Wang</b>, Xiaoxing Chen, Neil Gong"
+    venue: "arXiv Preprint, 2026"
+    paper_pdf: "https://arxiv.org/pdf/2611.17883"
+    selected: y
+
   - title: "Same-Origin Policy for Agentic Browsers"
     authors: "<b>Xilong Wang</b>, Xiaoxing Chen, Patrick Li, Dawn Song, Neil Gong"
     venue: "arXiv Preprint, 2026"
